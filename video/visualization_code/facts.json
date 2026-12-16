@@ -1,0 +1,147 @@
+{
+ "scenes": {
+  "high": {
+   "match_id": 2015213,
+   "event_id": "8_683",
+   "t0_frame": 54992,
+   "pass_frame": 55003,
+   "clock": "69:31.2",
+   "period": 2,
+   "score": 0.708422346475435,
+   "attempt": 1,
+   "broken_line": "second_last",
+   "attack": "Western United",
+   "defend": "Auckland FC",
+   "pitch_height_in": 6.062727272727273,
+   "line_height": 52.1700000166893,
+   "line_gap": 25.801332199573515,
+   "open_lanes": 5,
+   "shift": 3.52784039842576,
+   "duration": 1.1,
+   "pass_distance": 19.71
+  },
+  "low": {
+   "match_id": 2015213,
+   "event_id": "8_52",
+   "t0_frame": 4825,
+   "pass_frame": 4836,
+   "clock": "04:21.5",
+   "period": 1,
+   "score": 0.027838410878911233,
+   "attempt": 0,
+   "broken_line": null,
+   "attack": "Auckland FC",
+   "defend": "Western United",
+   "pitch_height_in": 6.062727272727273,
+   "line_height": 51.74000000953674,
+   "line_gap": 10.81666646401088,
+   "open_lanes": 0,
+   "shift": 0.7578838259683108,
+   "duration": 1.1,
+   "pass_distance": 15.42
+  }
+ },
+ "numbers": {
+  "n_matches": 20,
+  "n_possessions": 8597,
+  "n_attempts": 1242,
+  "n_held_matches": 5,
+  "n_held": 1898,
+  "n_held_attempts": 288,
+  "base_rate": 0.15174481750265195,
+  "top10_precision": 0.2962962962962963,
+  "top10_reviewed": 189,
+  "top10_hits": 56.0,
+  "random_hits": 28.67977050800122,
+  "lift": 1.9525958195647644,
+  "lift_ci": [
+   1.3299597527988087,
+   2.5661815478863557
+  ],
+  "matches_above_random": 4,
+  "shape_auc_gain": [
+   0.04688578329882698,
+   0.03195492682351253,
+   0.06474047444688547
+  ],
+  "team_list_size": 14,
+  "team_list_hits": 6,
+  "team_rate": 0.1958041958041958,
+  "median_duration": 1.3,
+  "possessions_per_match": 429.85
+ },
+ "review_top8": [
+  {
+   "time_start": "69:31.2",
+   "period": 2,
+   "score": 0.708422346475435,
+   "y_main": 1,
+   "furthest_line_break": "second_last",
+   "pass_outcome": "successful",
+   "event_id": "8_683"
+  },
+  {
+   "time_start": "65:17.3",
+   "period": 2,
+   "score": 0.5541589573370047,
+   "y_main": 0,
+   "furthest_line_break": null,
+   "pass_outcome": "successful",
+   "event_id": "8_642"
+  },
+  {
+   "time_start": "66:59.0",
+   "period": 2,
+   "score": 0.5474903775448163,
+   "y_main": 1,
+   "furthest_line_break": "second_last",
+   "pass_outcome": "successful",
+   "event_id": "8_662"
+  },
+  {
+   "time_start": "28:06.0",
+   "period": 1,
+   "score": 0.49725491345193334,
+   "y_main": 0,
+   "furthest_line_break": null,
+   "pass_outcome": "successful",
+   "event_id": "8_283"
+  },
+  {
+   "time_start": "58:45.3",
+   "period": 2,
+   "score": 0.4954633433608861,
+   "y_main": 1,
+   "furthest_line_break": "last",
+   "pass_outcome": "unsuccessful",
+   "event_id": "8_613"
+  },
+  {
+   "time_start": "06:37.0",
+   "period": 1,
+   "score": 0.45142983667836173,
+   "y_main": 0,
+   "furthest_line_break": null,
+   "pass_outcome": "successful",
+   "event_id": "8_83"
+  },
+  {
+   "time_start": "16:19.7",
+   "period": 1,
+   "score": 0.44174056645077975,
+   "y_main": 1,
+   "furthest_line_break": "last",
+   "pass_outcome": "unsuccessful",
+   "event_id": "8_192"
+  },
+  {
+   "time_start": "01:32.6",
+   "period": 1,
+   "score": 0.3753558613655418,
+   "y_main": 0,
+   "furthest_line_break": null,
+   "pass_outcome": "successful",
+   "event_id": "8_15"
+  }
+ ]
+}

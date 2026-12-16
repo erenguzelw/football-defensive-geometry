@@ -1,0 +1,38 @@
+[
+ {
+  "title": "Before the pass",
+  "en": "A player receives the ball and has about a second. Will the next pass try to break the defensive line? Can tracking data tell an analyst which moments to watch first?"
+ },
+ {
+  "title": "Read the block",
+  "en": "Here is a real moment from the A-League. Western United have just received the ball. I freeze it and read the block: the last two lines, how high it stands, the space between them, and the open lanes behind."
+ },
+ {
+  "title": "Too many moments",
+  "en": "There are too many of these moments to watch. About four hundred and thirty passes a match against an organised defence, and only one in seven tries to break a line."
+ },
+ {
+  "title": "Pipeline",
+  "en": "At every reception I measure the block and the attackers, and a simple logistic model gives one score. It learns from fifteen matches and is tested on five it never saw. Only receptions ending in a pass are scored, so this is for post-match review."
+ },
+ {
+  "title": "High, stretched",
+  "en": "Back to our moment. A high, stretched block: twenty-six metres between the lines and five open lanes. The score is seventy-one. About a second later, the pass broke the second-last line."
+ },
+ {
+  "title": "Same height, tighter",
+  "en": "Same match, almost the same block height, but only eleven metres between the lines and no open lane. The score is three, and there was no attempt."
+ },
+ {
+  "title": "Result",
+  "en": "Now the main result. Take the top ten percent for each team in each match. About thirty percent of those moments are line-break attempts, against fifteen at random: about twice the attempts for the same review time. And the defence matters. Adding its shape to ball and attacker positions ranks moments better, though not clearly in the short list."
+ },
+ {
+  "title": "Review list",
+  "en": "So an analyst gets a short list for each team. It ranks moments; it does not say a pass will work, and the scores are not probabilities. And twenty matches from one league is a small test."
+ },
+ {
+  "title": "Open source",
+  "en": "The code is open source: find the lines, describe the block, build the list. Don't watch everything. Start with the right moments."
+ }
+]

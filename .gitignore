@@ -1,0 +1,26 @@
+# competition data and everything derived from it (never commit)
+data/
+cache/
+outputs/
+*.parquet
+*.npz
+
+# local editor and tool folders
+.claude/
+.codex/
+.vscode/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# submission-side files, not part of the repository
+Final_Audit.md
+Voiceover_*.md
+*.pdf
+*.pptx
