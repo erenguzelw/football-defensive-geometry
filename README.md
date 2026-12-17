@@ -1,5 +1,7 @@
 # Reading the block: defensive shape and line-break attempts
 
+**Video (2:41):** [Measuring Defensive Shape at Ball Reception](https://youtu.be/17ZctOTw1rw)
+
 ## The question
 
 A pass that breaks the last lines of an organised block can change a match, and an analyst cannot review every
